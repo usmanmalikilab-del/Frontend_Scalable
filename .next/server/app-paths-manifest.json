@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/images/[imageId]/page": "app/images/[imageId]/page.js",
+  "/auth/page": "app/auth/page.js",
+  "/creator/page": "app/creator/page.js"
+}
